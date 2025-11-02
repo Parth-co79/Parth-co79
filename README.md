@@ -1,5 +1,4 @@
-## Hi there 👋
-
+[![An image of @parthco79's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/parthco79)](https://holopin.io/@parthco79)
 <!--
 **Parth-co79/Parth-co79** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
